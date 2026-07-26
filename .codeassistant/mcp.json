@@ -1,0 +1,11 @@
+{
+	"mcpServers": {
+		"file-mcp": {
+			"command": "g:\\projects\\file-mcp\\.venv\\Scripts\\python.exe",
+			"args": [
+				"main.py"
+			],
+			"cwd": "g:\\projects\\file-mcp"
+		}
+	}
+}
